@@ -17,7 +17,7 @@ On macOS, allow microphone access for voice capture and system audio recording f
 
 ## Updates
 
-Use **Settings → About → Check for updates**. For private releases, sign in with `gh auth login` using an account with access. Preview builds can see newer previews. Download and install the selected package manually.
+Use **Settings → About → Check for updates**. Preview builds can see newer previews. Download and install the selected package manually.
 
 ## Uninstall
 
