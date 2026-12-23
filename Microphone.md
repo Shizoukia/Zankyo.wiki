@@ -13,6 +13,15 @@ Wear headphones. Select your input under **Mic**, enable **Microphone capture**,
 | Processed audio moves but you hear nothing | Check the monitor device and the left faders on Mic and Master. |
 | OBS has music but no voice | Turn on the mic’s paper plane and check the right fader. |
 
+## Quiet voice in calls
+
+1. In the call app’s microphone test, compare the physical mic with `Zankyo - Microphone` at the same speaking distance. On Windows, use the assigned cable’s recording endpoint.
+2. If both are quiet, check the physical input level. On macOS, open **System Settings → Sound → Input** and select the hardware mic. A 100% fader in Zankyo applies no extra gain.
+3. If only the virtual mic is quiet, check **Mix into virtual microphone** and temporarily bypass the gate. Check whether the call app applies additional noise suppression.
+4. If you need more level, add **Gain** before the limiter. Start at 60% (about +2.4 dB) and test for clipping. This affects every destination receiving the mic.
+
+The headphone and Stream faders do not control the virtual microphone.
+
 ## Noise and echo
 
 - **RNNoise** reduces background noise while you speak. Lower its strength if speech sounds distorted.
