@@ -11,6 +11,12 @@ When the engine takes over the default output, apps using that output play throu
 - Drag a channel to reorder it. Right-click a custom channel to delete it. Use multi-select in the mixer to remove several at once.
 - Click **+** next to **Input** for another microphone. Each mic has its own input devices, effects and sends. The main microphone stays available.
 
+## Channel colors and balance
+
+Right-click a card title or a sidebar channel to pick a color. Open the channel to set a custom color. Master color is in **Outputs**. Select **Use theme color** to reset it.
+
+Connect the dots below two cards to add a balance bar. Each color shows that channel’s share of the headphone mix setting. At 46% / 54%, the left color fills 46% of the bar. Drag the divider to change the split. The Stream mix stays independent. Reordering cards keeps the colors and levels with their channels.
+
 ## Windows
 
 Use [VB-CABLE](https://vb-audio.com/Cable/) when an app needs a system device. In **Outputs → VB-CABLE**, assign one role per cable. Only allocate the roles you use.
